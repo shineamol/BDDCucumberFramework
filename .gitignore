@@ -1,0 +1,9 @@
+/allure-*/
+/cucumber-reports/
+/logs/
+/screenshots/
+/node_modules/
+/target/
+/test-output/
+.classpath
+.project
